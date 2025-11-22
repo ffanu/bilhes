@@ -1,0 +1,5 @@
+{
+  "name": "ISP Nexus - Network Management System",
+  "description": "A comprehensive ISP management solution featuring customer CRM, billing automation, package management, hotspot voucher generation, and Mikrotik router monitoring simulations.",
+  "requestFramePermissions": []
+}
